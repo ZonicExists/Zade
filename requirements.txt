@@ -1,0 +1,5 @@
+discord.py-self
+python-dotenv
+chat-exporter
+pyfiglet
+pypresence

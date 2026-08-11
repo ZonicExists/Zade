@@ -1,0 +1,15 @@
+{
+    "messages": {
+        "msg1": "test message 1",
+        "msg2": "test message 2"
+    },
+    "translate": {
+        "hosts": [
+            "https://libretranslate.de",
+            "https://libretranslate.com",
+            "Use only private hosts by libretranslate as base",
+            "Will add new api support in future updates"
+        ],
+        "api_key": null
+    }
+}

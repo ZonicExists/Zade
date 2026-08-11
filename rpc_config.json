@@ -1,0 +1,19 @@
+{
+    "name": "Custom RPC",
+    "details": "by Bitnade.com",
+    "state": "null",
+    "large_image": "null",
+    "large_text": "Custom RPC by Bitnade.com",
+    "small_image": null,
+    "small_text": null,
+    "type": 0,
+    "timestamps": null,
+    "application_id": 1350335380552941609,
+    "buttons": [
+        {
+            "label": "Example",
+            "url": "https://example.com"
+        }
+    ],
+    "enabled": false
+}
